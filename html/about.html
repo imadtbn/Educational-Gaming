@@ -38,23 +38,47 @@
     <link rel="manifest" href="../manifest.json">
     <!-- Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "WebPage",
+      "@id": "https://imadtbn.github.io/Educational-Gaming/html/about.html",
+      "url": "https://imadtbn.github.io/Educational-Gaming/html/about.html",
       "name": "أكاديمية المرح | من نحن",
       "description": "تعرف على أكاديمية المرح، رؤيتنا، وهدفنا في تقديم تعليم ممتع وآمن للأطفال.",
-      "url": "https://imadtbn.github.io/Educational-Gaming/html/about.html",
+      "isPartOf": {
+        "@id": "https://imadtbn.github.io/Educational-Gaming/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://imadtbn.github.io/Educational-Gaming/html/about.html#breadcrumb"
+      },
       "publisher": {
-        "@type": "Organization",
-        "name": "أكاديمية المرح",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://imadtbn.github.io/Educational-Gaming/assets/icon-512.svg"
-        }
+        "@id": "https://imadtbn.github.io/Educational-Gaming/#organization"
       },
       "inLanguage": "ar"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://imadtbn.github.io/Educational-Gaming/html/about.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://imadtbn.github.io/Educational-Gaming/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "من نحن",
+          "item": "https://imadtbn.github.io/Educational-Gaming/html/about.html"
+        }
+      ]
     }
-    </script>
+  ]
+}
+</script>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B1G7WFGDBR"></script>
